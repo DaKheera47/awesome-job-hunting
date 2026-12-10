@@ -11,6 +11,7 @@ A curated list of tools and resources that help people find jobs and manage thei
 
 - [JobOps](https://github.com/DaKheera47/job-ops) - Self-hosted job search and application tracker that searches multiple boards, helps tailor CVs, and tracks replies. Useful for managing the search through to follow-up while submitting applications yourself.
 - [freehire](https://freehire.me) - Open-source job search engine that aggregates postings from job boards and company ATS boards into one deduplicated catalogue, then derives structured filters from the posting text — seniority, remote policy, skills, visa sponsorship, relocation, security clearance — so hard eligibility can be filtered on instead of read out of each description. Search, company data and the documented REST API work without an account. Useful for ruling out ineligible roles before applying, and as a free job data API; it is also an OJCP provider, so agents can reach the same catalogue through that standard.
+- [Applylane](https://applylane.co/) - Job application tracker with a board, a browser extension that saves jobs from LinkedIn, Indeed and other job sites, and email forwarding that puts new applications on the board from their confirmation emails. Shows which job titles, job sites and resume versions get past the Applied stage, and flags applications that have gone quiet so you know when to follow up. Tracking is free and unlimited; an optional Pro plan adds AI tools. It does not auto-apply: you submit applications yourself.
 
 ## Standards and protocols
 
