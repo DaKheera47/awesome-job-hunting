@@ -22,17 +22,3 @@ A curated list of tools and resources that help people find jobs and manage thei
 Suggestions are welcome. See [the contribution guidelines](CONTRIBUTING.md) for the scope and submission criteria.
 
 This list is currently maintained by the creator of JobOps, its first entry. Entries are assessed for usefulness and fit regardless of affiliation.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
