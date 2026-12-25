@@ -11,6 +11,7 @@ A curated list of tools and resources that help people find jobs and manage thei
 
 - [JobOps](https://github.com/DaKheera47/job-ops) - Self-hosted job search and application tracker that searches multiple boards, helps tailor CVs, and tracks replies. Useful for managing the search through to follow-up while submitting applications yourself.
 - [freehire](https://freehire.me) - Open-source job search engine that aggregates postings from job boards and company ATS boards into one deduplicated catalogue, then derives structured filters from the posting text — seniority, remote policy, skills, visa sponsorship, relocation, security clearance — so hard eligibility can be filtered on instead of read out of each description. Search, company data and the documented REST API work without an account. Useful for ruling out ineligible roles before applying, and as a free job data API; it is also an OJCP provider, so agents can reach the same catalogue through that standard.
+- [DearHiringManager.io](https://dearhiringmanager.io) - Finds the hiring manager behind a job posting and returns their name, verified email and LinkedIn, so candidates can contact the right person. Free tier available.
 
 ## Standards and protocols
 
@@ -21,3 +22,17 @@ A curated list of tools and resources that help people find jobs and manage thei
 Suggestions are welcome. See [the contribution guidelines](CONTRIBUTING.md) for the scope and submission criteria.
 
 This list is currently maintained by the creator of JobOps, its first entry. Entries are assessed for usefulness and fit regardless of affiliation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
